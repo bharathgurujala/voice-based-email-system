@@ -38,8 +38,7 @@ voice_email/
 ├── voice_handler.py        # Speech recognition & TTS
 ├── email_handler.py        # IMAP/SMTP email operations
 ├── image_captioner.py      # InceptionV3 image captioning
-├── templates/
-│   └── index.html          # Web frontend
+├── index.html              # Web frontend
 ├── requirements.txt
 ├── .env.example
 └── README.md
@@ -51,8 +50,8 @@ voice_email/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/voice-email-system.git
-cd voice-email-system
+git clone https://github.com/bharathgurujala/voice-based-email-system.git
+cd voice-based-email-system
 ```
 
 ### 2. Install dependencies
