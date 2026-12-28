@@ -33,7 +33,7 @@ A fully hands-free AI-powered email client for blind and visually impaired users
 ## 📁 Project Structure
 
 ```
-voice_email/
+voice-based-email-system/
 ├── app.py                  # Flask main application
 ├── voice_handler.py        # Speech recognition & TTS
 ├── email_handler.py        # IMAP/SMTP email operations
@@ -97,4 +97,4 @@ Open your browser at `http://localhost:5000`
 
 **Bharath Gurujala** — AI/ML Engineer  
 📧 bharathchowdary1560@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/bharath-gurujala-40093b229)
+🔗 [LinkedIn](https://www.linkedin.com/in/bharath-gurujala-ai)
