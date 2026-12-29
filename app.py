@@ -1,3 +1,10 @@
+from dotenv import load_dotenv
+
+# Load .env before importing the handlers: email_handler and
+# voice_handler read EMAIL_ADDRESS / OPENAI_API_KEY etc. from the
+# environment at import time.
+load_dotenv()
+
 from flask import Flask, render_template, jsonify, request
 from email_handler import EmailHandler
 from voice_handler import VoiceHandler
@@ -96,4 +103,7 @@ def delete():
 
 if __name__ == '__main__':
     app.run(debug=True)
+
+
+
 
