@@ -54,6 +54,13 @@ git clone https://github.com/bharathgurujala/voice-based-email-system.git
 cd voice-based-email-system
 ```
 
+### 1a. Create a virtual environment (recommended)
+The speech and TensorFlow dependencies are heavy, so install them in a venv:
+```bash
+python -m venv venv
+source venv/bin/activate   # Windows: venv\Scripts\activate
+```
+
 ### 2. Install dependencies
 ```bash
 pip install -r requirements.txt
