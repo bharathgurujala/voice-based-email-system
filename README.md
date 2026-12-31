@@ -55,7 +55,7 @@ cd voice-based-email-system
 ```
 
 ### 1a. Create a virtual environment (recommended)
-The speech and TensorFlow dependencies are heavy, so install them in a venv:
+Use Python 3.10 or 3.11 for the virtual environment: `requirements.txt` pins `tensorflow==2.15.0`, which does not provide wheels for Python 3.12 or newer, so `pip install` can fail there. The speech and TensorFlow dependencies are heavy, so install them in a venv:
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
