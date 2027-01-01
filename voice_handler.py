@@ -2,6 +2,7 @@ import speech_recognition as sr
 import pyttsx3
 import openai
 import os
+import re
 
 openai.api_key = os.getenv("OPENAI_API_KEY")
 
@@ -56,7 +57,10 @@ class VoiceHandler:
         """Classify voice command into an intent."""
         command = command.lower()
         for intent, keywords in INTENTS.items():
-            if any(kw in command for kw in keywords):
+            # Word-boundary match so e.g. "already" does not trigger
+            # the "read" intent via substring matching.
+            if any(re.search(rf"\b{re.escape(kw)}\b", command)
+                   for kw in keywords):
                 return intent
         return "unknown"
 
